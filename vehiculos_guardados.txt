@@ -1,0 +1,2 @@
+Motocicleta;A5XZ3;Yamaha;R3;2
+Motocicleta;A7TR2;Honda;CBR 600;10

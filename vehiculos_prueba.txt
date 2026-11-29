@@ -1,0 +1,10 @@
+Automovil;BCT-482-A;Acura;TSX;1
+Motocicleta;A5XZ3;Yamaha;R3;2
+Automovil;BDF-725-B;Honda;Civic
+Automovil;BKR-381-C;;Corolla;3
+Camion;CBA-592-D;Ford;F150;4
+Automovil;BZM-813-E;Nissan;Sentra;A
+Automovil;CKL-294-F;Mazda;3;11
+Automovil;BCT-482-A;Honda;Accord;5
+Automovil;BPT-653-G;Chevrolet;Camaro;1
+Motocicleta;A7TR2;Honda;CBR 600;10
